@@ -1,0 +1,1797 @@
+<!DOCTYPE html>
+<!-- saved from url=(0050)file:///Users/minakoiwai/Downloads/skincare01.html -->
+<html lang="ja"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>日本スキンケア市場 深掘り教育資料 | FASCINE × RF</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Playfair+Display:ital,wght@0,700;1,400&display=swap');
+
+    :root {
+      --cream: #FDFAF5;
+      --white: #FFFFFF;
+      --coral: #F4845F;
+      --coral-light: #FDE8E0;
+      --coral-dark: #D96040;
+      --mint: #5BBFB5;
+      --mint-light: #E0F5F3;
+      --mint-dark: #3A9E94;
+      --gold: #C9A84C;
+      --gold-light: #FBF3E0;
+      --yellow: #F5C842;
+      --yellow-light: #FEF9E5;
+      --charcoal: #2C2C2C;
+      --gray-dark: #555555;
+      --gray-mid: #888888;
+      --gray-light: #F0EDEA;
+      --border: #E8E2DA;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      background: var(--cream);
+      color: var(--charcoal);
+      line-height: 1.8;
+    }
+
+    /* ===== COVER ===== */
+    .cover {
+      background: linear-gradient(135deg, #F4845F 0%, #F5C842 40%, #5BBFB5 100%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 60px 40px;
+      position: relative;
+      overflow: hidden;
+    }
+    .cover::before {
+      content: '';
+      position: absolute;
+      top: -100px; right: -100px;
+      width: 500px; height: 500px;
+      background: radial-gradient(circle, rgba(244,132,95,0.25) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+    .cover::after {
+      content: '';
+      position: absolute;
+      bottom: -80px; left: -80px;
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(91,191,181,0.2) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+    .cover-tag {
+      background: var(--coral);
+      color: white;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      padding: 6px 20px;
+      border-radius: 20px;
+      margin-bottom: 32px;
+      text-transform: uppercase;
+    }
+    .cover-brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 72px;
+      color: #2C2C2C;
+      letter-spacing: 4px;
+      margin-bottom: 8px;
+      line-height: 1;
+    }
+    .cover-brand span { color: #FFFFFF; }
+    .cover-subtitle {
+      font-size: 16px;
+      color: rgba(44,44,44,0.7);
+      letter-spacing: 6px;
+      margin-bottom: 48px;
+      font-weight: 300;
+    }
+    .cover-title {
+      font-size: 28px;
+      font-weight: 700;
+      color: #2C2C2C;
+      margin-bottom: 16px;
+      line-height: 1.4;
+    }
+    .cover-desc {
+      font-size: 14px;
+      color: rgba(44,44,44,0.75);
+      max-width: 560px;
+      line-height: 1.9;
+      margin-bottom: 48px;
+    }
+    .cover-meta {
+      display: flex;
+      gap: 32px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .cover-meta-item {
+      text-align: center;
+    }
+    .cover-meta-item .label {
+      font-size: 10px;
+      color: rgba(44,44,44,0.5);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .cover-meta-item .value {
+      font-size: 14px;
+      color: rgba(44,44,44,0.9);
+      font-weight: 500;
+    }
+    .cover-divider {
+      width: 60px;
+      height: 2px;
+      background: linear-gradient(90deg, var(--coral), var(--mint));
+      margin: 32px auto;
+    }
+
+    /* ===== TOC ===== */
+    .toc {
+      background: white;
+      padding: 60px 40px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .toc-title {
+      font-size: 13px;
+      letter-spacing: 4px;
+      color: var(--coral);
+      text-transform: uppercase;
+      font-weight: 700;
+      margin-bottom: 32px;
+    }
+    .toc-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .toc-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 16px 20px;
+      border-radius: 12px;
+      background: var(--cream);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: all 0.2s;
+      text-decoration: none;
+      color: inherit;
+    }
+    .toc-item:hover {
+      background: var(--coral-light);
+      border-color: var(--coral);
+      transform: translateX(4px);
+    }
+    .toc-num {
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--coral);
+      min-width: 36px;
+      font-family: 'Playfair Display', serif;
+    }
+    .toc-text {
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.4;
+    }
+
+    /* ===== SECTION WRAPPER ===== */
+    .section-wrapper {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 80px 40px;
+    }
+
+    /* ===== CHAPTER HEADER ===== */
+    .chapter-header {
+      margin-bottom: 48px;
+    }
+    .chapter-num {
+      font-size: 11px;
+      letter-spacing: 4px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .chapter-num.coral { color: var(--coral); }
+    .chapter-num.mint { color: var(--mint); }
+    .chapter-num.gold { color: var(--gold); }
+    .chapter-num.yellow { color: #C9A000; }
+    .chapter-title {
+      font-size: 32px;
+      font-weight: 900;
+      line-height: 1.3;
+      margin-bottom: 16px;
+    }
+    .chapter-lead {
+      font-size: 15px;
+      color: var(--gray-dark);
+      line-height: 1.9;
+      max-width: 720px;
+      border-left: 3px solid var(--coral);
+      padding-left: 20px;
+    }
+    .chapter-lead.mint-border { border-color: var(--mint); }
+    .chapter-lead.gold-border { border-color: var(--gold); }
+
+    /* ===== SECTION DIVIDER ===== */
+    .section-bg-white { background: white; }
+    .section-bg-cream { background: var(--cream); }
+    .section-bg-coral { background: var(--coral-light); }
+    .section-bg-mint { background: var(--mint-light); }
+    .section-bg-gold { background: var(--gold-light); }
+    .section-bg-dark { background: #1e1e1e; color: white; }
+
+    /* ===== CARD GRID ===== */
+    .card-grid {
+      display: grid;
+      gap: 20px;
+    }
+    .card-grid-2 { grid-template-columns: 1fr 1fr; }
+    .card-grid-3 { grid-template-columns: 1fr 1fr 1fr; }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 28px;
+      border: 1px solid var(--border);
+    }
+    .card.coral-accent { border-top: 4px solid var(--coral); }
+    .card.mint-accent { border-top: 4px solid var(--mint); }
+    .card.gold-accent { border-top: 4px solid var(--gold); }
+    .card.yellow-accent { border-top: 4px solid var(--yellow); }
+
+    .card-icon {
+      font-size: 28px;
+      margin-bottom: 12px;
+    }
+    .card-title {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .card-body {
+      font-size: 13px;
+      color: var(--gray-dark);
+      line-height: 1.8;
+    }
+
+    /* ===== CHANNEL CARDS ===== */
+    .channel-card {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      margin-bottom: 32px;
+    }
+    .channel-header {
+      padding: 24px 32px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    .channel-header.coral-bg { background: var(--coral); color: white; }
+    .channel-header.mint-bg { background: var(--mint); color: white; }
+    .channel-header.gold-bg { background: var(--gold); color: white; }
+    .channel-header.charcoal-bg { background: var(--charcoal); color: white; }
+    .channel-header.yellow-bg { background: var(--yellow); color: var(--charcoal); }
+    .channel-icon { font-size: 36px; }
+    .channel-name { font-size: 20px; font-weight: 700; }
+    .channel-sub { font-size: 12px; opacity: 0.8; margin-top: 2px; }
+    .channel-body {
+      padding: 28px 32px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+    .channel-section-title {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: var(--gray-mid);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .channel-section-body {
+      font-size: 13px;
+      color: var(--gray-dark);
+      line-height: 1.8;
+    }
+    .channel-brands {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .brand-tag {
+      background: var(--gray-light);
+      border-radius: 20px;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+    .brand-tag.coral { background: var(--coral-light); color: var(--coral-dark); }
+    .brand-tag.mint { background: var(--mint-light); color: var(--mint-dark); }
+    .brand-tag.gold { background: var(--gold-light); color: #8a6a00; }
+
+    /* ===== IMAGE BLOCKS ===== */
+    .product-image-row {
+      display: flex;
+      gap: 16px;
+      margin: 24px 0;
+      flex-wrap: wrap;
+    }
+    .product-image-item {
+      flex: 1;
+      min-width: 140px;
+      text-align: center;
+    }
+    .product-image-item img {
+      width: 100%;
+      max-width: 160px;
+      height: 160px;
+      object-fit: contain;
+      border-radius: 12px;
+      background: white;
+      border: 1px solid var(--border);
+      padding: 8px;
+    }
+    .product-image-item .caption {
+      font-size: 11px;
+      color: var(--gray-mid);
+      margin-top: 6px;
+    }
+
+    /* ===== TABLE ===== */
+    .styled-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      margin: 24px 0;
+    }
+    .styled-table th {
+      background: var(--charcoal);
+      color: white;
+      padding: 14px 18px;
+      text-align: left;
+      font-weight: 600;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+    .styled-table td {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+      line-height: 1.6;
+    }
+    .styled-table tr:last-child td { border-bottom: none; }
+    .styled-table tr:nth-child(even) td { background: var(--cream); }
+    .styled-table .highlight { font-weight: 700; color: var(--coral-dark); }
+    .styled-table .badge {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 10px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .badge-high { background: #FDECEA; color: #C0392B; }
+    .badge-mid { background: #FEF9E5; color: #8a6a00; }
+    .badge-low { background: #E8F8F5; color: #1a7a6e; }
+
+    /* ===== INSIGHT BOX ===== */
+    .insight-box {
+      background: var(--charcoal);
+      color: white;
+      border-radius: 20px;
+      padding: 36px 40px;
+      margin: 40px 0;
+      position: relative;
+      overflow: hidden;
+      border-left: 6px solid var(--coral);
+      box-shadow: 0 8px 32px rgba(244,132,95,0.18);
+    }
+    .insight-box::before {
+      content: '💡';
+      position: absolute;
+      top: -10px; right: 20px;
+      font-size: 100px;
+      opacity: 0.07;
+    }
+    .insight-box .label {
+      font-size: 11px;
+      letter-spacing: 3px;
+      color: var(--coral);
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .insight-box .label::before {
+      content: '';
+      display: inline-block;
+      width: 24px;
+      height: 3px;
+      background: var(--coral);
+      border-radius: 2px;
+    }
+    .insight-box .text {
+      font-size: 16px;
+      line-height: 1.9;
+      color: rgba(255,255,255,0.92);
+    }
+    .insight-box .text strong {
+      color: var(--yellow);
+      font-weight: 700;
+    }
+    .insight-box .key-statement {
+      font-size: 20px;
+      font-weight: 700;
+      color: white;
+      line-height: 1.6;
+      margin-bottom: 16px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid rgba(255,255,255,0.15);
+    }
+    .insight-box.mint-theme {
+      border-left-color: var(--mint);
+      box-shadow: 0 8px 32px rgba(91,191,181,0.18);
+    }
+    .insight-box.mint-theme::before { content: '🌿'; }
+    .insight-box.mint-theme .label { color: var(--mint); }
+    .insight-box.mint-theme .label::before { background: var(--mint); }
+    .insight-box.mint-theme .text strong { color: #a8f0e8; }
+    .insight-box.gold-theme {
+      border-left-color: var(--gold);
+      box-shadow: 0 8px 32px rgba(201,168,76,0.18);
+    }
+    .insight-box.gold-theme::before { content: '⭐'; }
+    .insight-box.gold-theme .label { color: var(--gold); }
+    .insight-box.gold-theme .label::before { background: var(--gold); }
+    .insight-box.gold-theme .text strong { color: var(--yellow); }
+
+    /* ===== HIGHLIGHT MARKER ===== */
+    .hl {
+      background: linear-gradient(transparent 60%, rgba(245,200,66,0.55) 60%);
+      font-weight: 700;
+    }
+    .hl-coral {
+      background: linear-gradient(transparent 60%, rgba(244,132,95,0.4) 60%);
+      font-weight: 700;
+    }
+    .hl-mint {
+      background: linear-gradient(transparent 60%, rgba(91,191,181,0.4) 60%);
+      font-weight: 700;
+    }
+
+    /* ===== TREND PILLS ===== */
+    .trend-section {
+      margin: 32px 0;
+    }
+    .trend-section-title {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: var(--gray-mid);
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .ingredient-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .ingredient-card {
+      background: white;
+      border-radius: 14px;
+      padding: 20px 22px;
+      border: 1px solid var(--border);
+      position: relative;
+    }
+    .ingredient-card .ing-name {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .ingredient-card .ing-type {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 10px;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+    .type-classic { background: #E8F8F5; color: var(--mint-dark); }
+    .type-rising { background: var(--coral-light); color: var(--coral-dark); }
+    .type-emerging { background: var(--gold-light); color: #8a6a00; }
+    .ingredient-card .ing-body {
+      font-size: 12px;
+      color: var(--gray-dark);
+      line-height: 1.7;
+    }
+
+    /* ===== WORRY TABLE ===== */
+    .worry-row {
+      display: flex;
+      align-items: stretch;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      margin-bottom: 12px;
+      background: white;
+    }
+    .worry-label {
+      width: 160px;
+      min-width: 160px;
+      padding: 16px 20px;
+      font-weight: 700;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+    }
+    .worry-label.high { background: var(--coral); color: white; }
+    .worry-label.mid-high { background: #F5A87A; color: white; }
+    .worry-label.mid { background: var(--gold); color: white; }
+    .worry-content {
+      flex: 1;
+      padding: 16px 20px;
+      font-size: 12px;
+      color: var(--gray-dark);
+      line-height: 1.7;
+    }
+    .worry-ingredients {
+      width: 200px;
+      padding: 16px 20px;
+      background: var(--cream);
+      font-size: 11px;
+      color: var(--gray-mid);
+      line-height: 1.7;
+    }
+
+    /* ===== SEGMENT CARDS ===== */
+    .segment-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .segment-card {
+      border-radius: 16px;
+      padding: 24px;
+      position: relative;
+      overflow: hidden;
+    }
+    .segment-card::after {
+      content: attr(data-emoji);
+      position: absolute;
+      bottom: -10px; right: 10px;
+      font-size: 60px;
+      opacity: 0.12;
+    }
+    .seg-1 { background: var(--coral-light); border: 1px solid var(--coral); }
+    .seg-2 { background: var(--mint-light); border: 1px solid var(--mint); }
+    .seg-3 { background: var(--gold-light); border: 1px solid var(--gold); }
+    .seg-4 { background: #F0EBF8; border: 1px solid #9B59B6; }
+    .seg-5 { background: #EBF5FB; border: 1px solid #3498DB; }
+    .seg-6 { background: #FEF9E5; border: 1px solid var(--yellow); }
+    .segment-card .seg-num {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      opacity: 0.6;
+      margin-bottom: 6px;
+    }
+    .segment-card .seg-name {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .segment-card .seg-body {
+      font-size: 12px;
+      line-height: 1.7;
+      color: var(--gray-dark);
+    }
+
+    /* ===== CHANNEL MAP ===== */
+    .channel-map-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+    .channel-map-table th {
+      background: var(--charcoal);
+      color: white;
+      padding: 12px 16px;
+      text-align: center;
+      font-weight: 600;
+    }
+    .channel-map-table td {
+      padding: 12px 16px;
+      border: 1px solid var(--border);
+      text-align: center;
+      background: white;
+    }
+    .channel-map-table .price-label {
+      background: var(--cream);
+      font-weight: 700;
+      text-align: left;
+      color: var(--charcoal);
+    }
+    .map-brand {
+      display: inline-block;
+      background: var(--cream);
+      border-radius: 8px;
+      padding: 3px 8px;
+      margin: 2px;
+      font-size: 11px;
+      border: 1px solid var(--border);
+    }
+    .map-brand.strong { background: var(--coral-light); border-color: var(--coral); color: var(--coral-dark); font-weight: 700; }
+    .map-brand.korean { background: var(--mint-light); border-color: var(--mint); color: var(--mint-dark); }
+
+    /* ===== SNS TABLE ===== */
+    .sns-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .sns-card {
+      background: white;
+      border-radius: 14px;
+      padding: 20px 22px;
+      border: 1px solid var(--border);
+      display: flex;
+      gap: 16px;
+    }
+    .sns-icon {
+      font-size: 32px;
+      min-width: 40px;
+    }
+    .sns-name {
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .sns-role {
+      font-size: 11px;
+      color: var(--coral);
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .sns-body {
+      font-size: 12px;
+      color: var(--gray-dark);
+      line-height: 1.7;
+    }
+
+    /* ===== REGULATION ===== */
+    .reg-compare {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin: 24px 0;
+    }
+    .reg-box {
+      border-radius: 14px;
+      padding: 24px;
+      border: 2px solid;
+    }
+    .reg-box.allowed { border-color: var(--mint); background: var(--mint-light); }
+    .reg-box.forbidden { border-color: var(--coral); background: var(--coral-light); }
+    .reg-box .reg-title {
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .reg-box.allowed .reg-title { color: var(--mint-dark); }
+    .reg-box.forbidden .reg-title { color: var(--coral-dark); }
+    .reg-item {
+      font-size: 12px;
+      color: var(--gray-dark);
+      padding: 6px 0;
+      border-bottom: 1px solid rgba(0,0,0,0.06);
+      line-height: 1.6;
+    }
+    .reg-item:last-child { border-bottom: none; }
+
+    /* ===== FASCINE SECTION ===== */
+    .fascine-questions {
+      counter-reset: q;
+    }
+    .fascine-q {
+      display: flex;
+      gap: 20px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .fascine-q:last-child { border-bottom: none; }
+    .fascine-q-num {
+      counter-increment: q;
+      min-width: 40px;
+      height: 40px;
+      background: var(--coral);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+    .fascine-q-text {
+      font-size: 14px;
+      font-weight: 600;
+      padding-top: 8px;
+      line-height: 1.6;
+    }
+
+    /* ===== FOOTER ===== */
+    .report-footer {
+      background: var(--charcoal);
+      color: rgba(255,255,255,0.5);
+      text-align: center;
+      padding: 40px;
+      font-size: 12px;
+      line-height: 2;
+    }
+    .report-footer strong { color: rgba(255,255,255,0.8); }
+
+    /* ===== UTILITIES ===== */
+    .mt8 { margin-top: 8px; }
+    .mt16 { margin-top: 16px; }
+    .mt24 { margin-top: 24px; }
+    .mt32 { margin-top: 32px; }
+    .mt48 { margin-top: 48px; }
+    .mb8 { margin-bottom: 8px; }
+    .mb16 { margin-bottom: 16px; }
+    .mb24 { margin-bottom: 24px; }
+    .mb32 { margin-bottom: 32px; }
+    .text-coral { color: var(--coral); }
+    .text-mint { color: var(--mint-dark); }
+    .text-gold { color: var(--gold); }
+    .text-gray { color: var(--gray-dark); }
+    .font-bold { font-weight: 700; }
+    .font-sm { font-size: 13px; }
+    .font-xs { font-size: 12px; }
+
+    p { margin-bottom: 16px; font-size: 14px; line-height: 1.9; }
+    h3 { font-size: 18px; font-weight: 700; margin: 32px 0 12px; }
+    h4 { font-size: 15px; font-weight: 700; margin: 24px 0 8px; color: var(--coral-dark); }
+
+    @media (max-width: 768px) {
+      .card-grid-2, .card-grid-3 { grid-template-columns: 1fr; }
+      .channel-body { grid-template-columns: 1fr; }
+      .toc-grid { grid-template-columns: 1fr; }
+      .segment-grid { grid-template-columns: 1fr 1fr; }
+      .reg-compare { grid-template-columns: 1fr; }
+      .sns-grid { grid-template-columns: 1fr; }
+      .cover-brand { font-size: 48px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== COVER ===== -->
+<section class="cover">
+  <div class="cover-tag">Confidential — For Internal Use Only</div>
+  <div class="cover-brand">Fasciné</div>
+  <div class="cover-subtitle">Taiwan Skincare Brand</div>
+  <div class="cover-divider"></div>
+  <div class="cover-title">日本スキンケア市場<br>深掘り教育資料</div>
+  <div class="cover-desc">
+    FACINEが日本市場に参入するにあたり、「日本のスキンケア市場がどのような構造になっているか」を深く理解してもらうための教育資料です。単なる市場規模の提示ではなく、<strong style="color:var(--coral)">なぜその商品が売れ、なぜ売れないのか</strong>という消費者心理と市場構造の論理を伝えることを目的としています。
+  </div>
+  <div class="cover-meta">
+    <div class="cover-meta-item">
+      <div class="label">作成者</div>
+      <div class="value">Minako Iwai（RF）</div>
+    </div>
+    <div class="cover-meta-item">
+      <div class="label">作成日</div>
+      <div class="value">2026年4月</div>
+    </div>
+    <div class="cover-meta-item">
+      <div class="label">対象</div>
+      <div class="value">FASCINE 提案書付属資料</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TOC ===== -->
+<section class="section-bg-white">
+  <div class="toc">
+    <div class="toc-title">Contents — 目次</div>
+    <div class="toc-grid">
+      <a href="file:///Users/minakoiwai/Downloads/index%20(3).html#ch2" class="toc-item">
+        <div class="toc-num">02</div>
+        <div class="toc-text">チャネル別の市場構造と消費者特性</div>
+      </a>
+      <a href="file:///Users/minakoiwai/Downloads/index%20(3).html#ch3" class="toc-item">
+        <div class="toc-num">03</div>
+        <div class="toc-text">消費者の「財布の開き方」——カテゴリー別価格感度</div>
+      </a>
+      <a href="file:///Users/minakoiwai/Downloads/index%20(3).html#ch4" class="toc-item">
+        <div class="toc-num">04</div>
+        <div class="toc-text">主要な肌悩みと需要の優先順位・成分トレンド</div>
+      </a>
+      <a href="file:///Users/minakoiwai/Downloads/index%20(3).html#ch5" class="toc-item">
+        <div class="toc-num">05</div>
+        <div class="toc-text">韓国コスメの台頭と競争環境の変化</div>
+      </a>
+      <a href="file:///Users/minakoiwai/Downloads/index%20(3).html#ch6" class="toc-item">
+        <div class="toc-num">06</div>
+        <div class="toc-text">消費者セグメントの実態——行動と心理で見る</div>
+      </a>
+      <a href="file:///Users/minakoiwai/Downloads/index%20(3).html#ch7" class="toc-item">
+        <div class="toc-num">07</div>
+        <div class="toc-text">競合環境の地図——誰と戦うことになるか</div>
+      </a>
+      <a href="file:///Users/minakoiwai/Downloads/index%20(3).html#ch8" class="toc-item">
+        <div class="toc-num">08</div>
+        <div class="toc-text">日本市場特有の設計制約（文化・インサイト）</div>
+      </a>
+      <a href="file:///Users/minakoiwai/Downloads/index%20(3).html#ch9" class="toc-item">
+        <div class="toc-num">09</div>
+        <div class="toc-text">規制と信頼構造（薬機法・表現制約）</div>
+      </a>
+      <a href="file:///Users/minakoiwai/Downloads/index%20(3).html#ch10" class="toc-item">
+        <div class="toc-num">10</div>
+        <div class="toc-text">SNSプラットフォーム別の役割と認知獲得</div>
+      </a>
+      <a href="file:///Users/minakoiwai/Downloads/index%20(3).html#ch11" class="toc-item">
+        <div class="toc-num">11</div>
+        <div class="toc-text">FACINEへの示唆——「勝てるポジション」を考える前提</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHAPTER 2: CHANNELS ===== -->
+<section class="section-bg-cream" id="ch2">
+  <div class="section-wrapper">
+    <div class="chapter-header">
+      <div class="chapter-num coral">Chapter 02</div>
+      <div class="chapter-title">チャネル別の市場構造と消費者特性</div>
+      <div class="chapter-lead">日本のスキンケア市場を理解する上で最も重要なのは、<strong>「どこで買うか」が「何を買うか」と「なぜ買うか」を規定している</strong>という点である。チャネルは単なる流通経路ではなく、<span class="hl">消費者の価値観と購買心理の表れ</span>である。</div>
+    </div>
+
+    <!-- ドラッグストア -->
+    <div class="channel-card">
+      <div class="channel-header coral-bg">
+        <div class="channel-icon">🏪</div>
+        <div>
+          <div class="channel-name">ドラッグストア（マスチャネル）</div>
+          <div class="channel-sub">スキンケア販売の最大チャネル。「試せる・比べられる・すぐ買える」利便性が強み</div>
+        </div>
+      </div>
+      <div class="channel-body">
+        <div>
+          <div class="channel-section-title">主要ブランド</div>
+          <div class="channel-brands">
+            <span class="brand-tag coral">肌ラボ（ロート製薬）</span>
+            <span class="brand-tag coral">ちふれ</span>
+            <span class="brand-tag coral">ニベア</span>
+            <span class="brand-tag coral">キュレル</span>
+            <span class="brand-tag coral">雪肌精（コーセー）</span>
+          </div>
+          <div class="mt16" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+            <div style="text-align:center;">
+              <img src="file:///Users/minakoiwai/Downloads/assets/hadlabo_gokujun.jpg" alt="肌ラボ 極潤" style="height:110px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;display:block;">
+              <div style="font-size:10px;color:var(--gray-mid);margin-top:4px;">肌ラボ 極潤</div>
+            </div>
+            <div style="text-align:center;">
+              <img src="file:///Users/minakoiwai/Downloads/assets/curel_cream.jpg" alt="キュレル" style="height:110px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;display:block;">
+              <div style="font-size:10px;color:var(--gray-mid);margin-top:4px;">キュレル</div>
+            </div>
+            <div style="text-align:center;">
+              <img src="file:///Users/minakoiwai/Downloads/assets/chifure.png" alt="ちふれ" style="height:110px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;display:block;">
+              <div style="font-size:10px;color:var(--gray-mid);margin-top:4px;">ちふれ</div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="channel-section-title">消費者心理の核心</div>
+          <div class="channel-section-body">
+            <strong>① コスパ重視層：</strong>「とにかく安くて、それなりの効果が得られるものが欲しい」という徹底したコスト意識。<br><br>
+            <strong>② 賢い分散投資層：</strong>「美容液にはお金をかけるが、このアイテム（洗顔や化粧水など）はドラコスで十分」という合理的な割り切り。<br><br>
+            「安価で失敗しても痛くない」「日常の買い物ついでに買える」という手軽さと、「このアイテムはドラコスで済ませるのが賢い」という分散投資の選択肢として機能している。
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- デパコス -->
+    <div class="channel-card">
+      <div class="channel-header charcoal-bg">
+        <div class="channel-icon">🏬</div>
+        <div>
+          <div class="channel-name">デパートコスメ（デパコス）</div>
+          <div class="channel-sub">高価格帯の中核。外資系ブランドと国内高級ラインが競合する</div>
+        </div>
+      </div>
+      <div class="channel-body">
+        <div>
+          <div class="channel-section-title">主要ブランド</div>
+          <div class="channel-brands">
+            <span class="brand-tag">ランコム</span>
+            <span class="brand-tag">SK-II</span>
+            <span class="brand-tag">エスティローダー</span>
+            <span class="brand-tag">シャネル</span>
+            <span class="brand-tag">クレ・ド・ポーボーテ</span>
+            <span class="brand-tag">資生堂高級ライン</span>
+          </div>
+          <div class="mt16" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+            <div style="text-align:center;">
+              <img src="file:///Users/minakoiwai/Downloads/assets/lancome_genifique.png" alt="ランコム ジェニフィック" style="height:110px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;display:block;">
+              <div style="font-size:10px;color:var(--gray-mid);margin-top:4px;">ランコム</div>
+            </div>
+            <div style="text-align:center;">
+              <img src="file:///Users/minakoiwai/Downloads/assets/skii_essence.jpg" alt="SK-II フェイシャルトリートメント" style="height:110px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;display:block;">
+              <div style="font-size:10px;color:var(--gray-mid);margin-top:4px;">SK-II</div>
+            </div>
+            <div style="text-align:center;">
+              <img src="file:///Users/minakoiwai/Downloads/assets/cledepeau.jpg" alt="クレ・ド・ポーボーテ" style="height:110px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;display:block;">
+              <div style="font-size:10px;color:var(--gray-mid);margin-top:4px;">クレ・ド・ポー</div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="channel-section-title">消費者心理の核心</div>
+          <div class="channel-section-body">
+            <strong>「高揚感」と「ご褒美感覚」の最重視：</strong>成分だけを合理的に重視するなら、同価格帯のドクターズコスメや皮膚科処方の方が優れている場合もある。それでもあえてデパコスを選ぶのは、パッケージの高級感やブランドの世界観がもたらす<strong>情緒的価値（高揚感）</strong>を求めているからである。<br><br>
+            <strong>アイデンティティの表現：</strong>「このブランドを使っている自分」というステータス感。BAとの関係性自体は購入の絶対条件ではなくなりつつある。ブランドが放つオーラや「特別感」にお金を払っており、成分の良さは前提とした上で、その上に乗る情緒的価値が購買の最大のドライバーとなっている。
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- EC -->
+    <div class="channel-card">
+      <div class="channel-header mint-bg">
+        <div class="channel-icon">💻</div>
+        <div>
+          <div class="channel-name">EC（オンライン購買）</div>
+          <div class="channel-sub">EC化率約8.82%（2022年、経済産業省）。成長率は高く、口コミ資産が参入の壁</div>
+        </div>
+      </div>
+      <div class="channel-body">
+        <div>
+          <div class="channel-section-title">主要プレイヤー</div>
+          <div class="channel-brands">
+            <span class="brand-tag mint">Amazon</span>
+            <span class="brand-tag mint">楽天市場</span>
+            <span class="brand-tag mint">@cosme SHOPPING</span>
+            <span class="brand-tag mint">ブランド公式EC</span>
+          </div>
+          <div class="mt16 channel-section-body">
+            <strong>消費者心理：</strong><br>
+            ・口コミ・レビューが豊富で比較しやすい<br>
+            ・定期購入（サブスク）で継続コストが下がる<br>
+            ・SNSで見た商品をすぐ買える即時性
+          </div>
+        </div>
+        <div>
+          <div class="channel-section-title">重要な示唆</div>
+          <div class="channel-section-body">
+            女性の約<strong>95%</strong>が購入前に口コミを参考にしており（2025年調査）、「レビューがない商品は選択肢に入らない」という状況が定着している。<br><br>
+            つまり、EC参入においては<strong>商品力よりも口コミ資産の有無</strong>が初期の壁となる。
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- サロン専売 -->
+    <div class="channel-card">
+      <div class="channel-header gold-bg">
+        <div class="channel-icon">✨</div>
+        <div>
+          <div class="channel-name">サロン専売品（エステ専売）</div>
+          <div class="channel-sub">エステサロンのみで販売。希少性と専門性を演出し、極めて高い購入転換率が特徴</div>
+        </div>
+      </div>
+      <div class="channel-body">
+        <div>
+          <div class="channel-section-title">消費者の特性</div>
+          <div class="channel-section-body">
+            エステに通う<strong>準富裕層以上</strong>が主な顧客層。自分で成分を細かく調べるよりも、「自分より美容の知識があり、実際に肌が綺麗なエステティシャン（上位情報源）」のおすすめをそのまま信じて購入する傾向が強い。
+          </div>
+        </div>
+        <div>
+          <div class="channel-section-title">購買構造の特徴</div>
+          <div class="channel-section-body">
+            不特定多数の口コミよりも、目の前の「信頼できるプロ」の強力なレコメンドが効くため、<strong>一度興味を持った際の購入までの成約率（CVR）が非常に高い</strong>のが特徴。「この人が言うなら間違いない」という信頼が購買を動かす。
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ドクターズコスメ -->
+    <div class="channel-card">
+      <div class="channel-header yellow-bg">
+        <div class="channel-icon">🔬</div>
+        <div>
+          <div class="channel-name">ドクターズコスメ・医師監修コスメ</div>
+          <div class="channel-sub">2024年度市場規模1,239億円（矢野経済研究所）。エビデンス志向が成長を下支え</div>
+        </div>
+      </div>
+      <div class="channel-body">
+        <div>
+          <div class="channel-section-title">主要ブランド</div>
+          <div class="channel-brands">
+            <span class="brand-tag gold">Obagi（ロート製薬）</span>
+            <span class="brand-tag gold">DRX（アルビオン）</span>
+            <span class="brand-tag gold">自由が丘クリニック</span>
+          </div>
+          <div class="mt16">
+            <img src="file:///Users/minakoiwai/Downloads/assets/obagi_c.jpg" alt="Obagi C" style="height:120px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;">
+            <img src="file:///Users/minakoiwai/Downloads/assets/obagi_x.jpg" alt="Obagi X" style="height:120px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;margin-left:8px;">
+          </div>
+        </div>
+        <div>
+          <div class="channel-section-title">消費者心理と高価格リピートの条件</div>
+          <div class="channel-section-body">
+            ・「医師が開発・監修している」という科学的権威への信頼<br>
+            ・「美容医療の延長線上にある」という施術後ケアの文脈<br>
+            ・「成分の濃度・配合根拠が明示されている」透明性への安心感<br><br>
+            <strong>Obagiの成功要因：</strong>「ビタミンC＝Obagi」という成分ブランディングの確立、SNSでの「#オバジCセラムチャレンジ」によるUGCの蓄積、美容家・著名人による自然な愛用発信という3要素の組み合わせ（WTC、2025年11月）。
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="insight-box">
+      <div class="label">Key Insight — チャネル戦略</div>
+      <div class="key-statement">「科学的根拠」×「体感できる変化」×「語りたくなるコミュニティ」——この三位一体が高価格リピートの必要条件である。</div>
+      <div class="text">高価格でリピートされる商品の条件は<strong>「科学的根拠」×「体感できる変化」×「語りたくなるコミュニティ」</strong>の三位一体である。どのチャネルで戦うかによって、この三要素の重み付けが変わる。ドラコスは「手軽さ」、デパコスは「高揚感」、ECは「口コミ資産」、サロン専売は「権威性」、ドクターズは「科学的信頼」——それぞれのチャネルには消費者が求める「価値の質」が小异なる。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHAPTER 3: WALLET ===== -->
+<section class="section-bg-white" id="ch3">
+  <div class="section-wrapper">
+    <div class="chapter-header">
+      <div class="chapter-num mint">Chapter 03</div>
+      <div class="chapter-title">消費者の「財布の開き方」<br>——カテゴリー別の価格感度</div>
+      <div class="chapter-lead mint-border">日本のスキンケア消費者を理解する上で最も見落とされがちな視点が、<strong>「同じ人でも商品カテゴリーによって全く異なる価格感度を持つ」</strong>という事実である。<span class="hl-mint">「美容液には高い投資意欲」「洗顔はプチプラで十分」という分散投資の心理が、日本市場の消費行動の基本構造である</span>。</div>
+    </div>
+
+    <h3>カテゴリー別の支出傾向</h3>
+    <p>月間スキンケア費のボリュームゾーンは「1,001〜5,000円」（37.6%）であるが、最もお金をかけているアイテムは<strong>美容液</strong>であり、次いで化粧水という順序になっている（クロコス調べ）。</p>
+
+    <table class="styled-table">
+      <thead>
+        <tr>
+          <th>カテゴリー</th>
+          <th>価格感度</th>
+          <th>消費者の心理</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>洗顔料</td>
+          <td><span class="badge badge-low">低い（プチプラ許容）</span></td>
+          <td>「流してしまうもの」「成分が残らない」という認識</td>
+        </tr>
+        <tr>
+          <td>化粧水</td>
+          <td><span class="badge badge-mid">中程度</span></td>
+          <td>「肌の土台」として重視するが、コスパ重視層も多い</td>
+        </tr>
+        <tr>
+          <td class="highlight">美容液</td>
+          <td><span class="badge badge-high">高い（最も投資意欲が高い）</span></td>
+          <td>「ここに成分が凝縮されている」という認識。高単価でも納得感が高い</td>
+        </tr>
+        <tr>
+          <td>クリーム・乳液</td>
+          <td><span class="badge badge-mid">中〜高</span></td>
+          <td>「蓋をする」役割として重視。ただし美容液より優先度は低い</td>
+        </tr>
+        <tr>
+          <td>日焼け止め</td>
+          <td><span class="badge badge-low">低〜中</span></td>
+          <td>機能重視でブランドへのこだわりは薄い。韓国コスメが強い</td>
+        </tr>
+        <tr>
+          <td class="highlight">目元ケア</td>
+          <td><span class="badge badge-high">高い（特定層で非常に高い）</span></td>
+          <td>「目元は老けが出やすい」という意識から、高単価を受け入れやすい</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="insight-box mint-theme">
+      <div class="label">Key Insight — 分散投資の法則</div>
+      <div class="key-statement">「洗顔はドラコス、美容液はデパコス」——日本の消費者はカテゴリーごとに財布を最適化する「費用分散投資」を当たり前に行っている。</div>
+      <div class="text">「洗顔はドラッグストアのプチプラで、美容液はデパコスを使う」という組み合わせは非常に一般的であり、消費者は価格帯を商品カテゴリーごとに最適化している。したがって、FACINEが日本市場に入る際は、<strong>「どのカテゴリーで勝負するか」が価格設定と訴求軸の両方に直結する</strong>。特に美容液は「最もお金をかけるアイテム」として消費者に認識されており、<strong>美容液での参入は最も投資意欲が高い市場へのアクセスを意味する</strong>。</div>
+    </div>
+
+    <h3>高価格でも売れる商品 vs. 売れない商品の分岐点</h3>
+
+    <div class="card-grid card-grid-2 mt24">
+      <div class="card coral-accent">
+        <div class="card-icon">✅</div>
+        <div class="card-title">高価格でリピートされる商品の条件</div>
+        <div class="card-body">
+          <strong>① 体感できる変化がある</strong><br>
+          使い始めて2〜4週間以内に「肌が変わった」と感じられること。変化が遅すぎると離脱する。<br><br>
+          <strong>② 成分に語れるストーリーがある</strong><br>
+          「なぜこの成分が効くのか」を消費者が他者に説明できること。これがUGCと口コミの原動力になる。<br><br>
+          <strong>③ 使い切り日数と購入サイクルが合っている</strong><br>
+          使い切る前に「次を買わなければ」という不安が生まれる設計。定期購入への誘導が自然に行われているブランドはリピート率が高い。<br><br>
+          <strong>④ 「やめると怖い」という依存感</strong><br>
+          肌が改善されると「やめたら戻ってしまう」という心理が生まれ、これが最強のリテンション要因になる。
+        </div>
+      </div>
+      <div class="card" style="border-top:4px solid #e0e0e0;background:#fafafa;">
+        <div class="card-icon">❌</div>
+        <div class="card-title" style="color:var(--gray-dark)">高価格なのに売れない商品のパターン</div>
+        <div class="card-body">
+          <strong>・効果の実感が遅い</strong>（3ヶ月以上かかる）のに、その旨を事前に伝えていない<br><br>
+          <strong>・成分の説明が専門的すぎて</strong>消費者が他者に伝えられない<br><br>
+          <strong>・ブランドの世界観が曖昧</strong>で「なぜこのブランドでなければならないか」が不明<br><br>
+          <strong>・口コミ資産がなく</strong>、購入前の信頼形成ができていない
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHAPTER 4: WORRIES & INGREDIENTS ===== -->
+<section class="section-bg-coral" id="ch4">
+  <div class="section-wrapper">
+    <div class="chapter-header">
+      <div class="chapter-num coral">Chapter 04</div>
+      <div class="chapter-title">主要な肌悩みと需要の優先順位<br>成分トレンドの変遷</div>
+      <div class="chapter-lead">日本のスキンケア市場における需要は特定の悩みカテゴリーを中心に形成されている。さらに近年、SNSを通じた情報の民主化により、<span class="hl">消費者の成分リテラシーが構造的に変化している</span>。</div>
+    </div>
+
+    <h3>日本人女性の主要な肌悩みランキング</h3>
+
+    <div class="worry-row">
+      <div class="worry-label high">毛穴・ざらつき</div>
+      <div class="worry-content"><strong>需要：非常に高い。</strong>年代を問わず最も多くの女性が悩む。「毛穴レス肌」への憧れはSNSで常に話題になり、ビフォーアフター動画が最もバイラルしやすいカテゴリー。競合は非常に激しい。</div>
+      <div class="worry-ingredients">ナイアシンアミド<br>BHA（サリチル酸）<br>AHA</div>
+    </div>
+    <div class="worry-row">
+      <div class="worry-label high">シミ・くすみ・美白</div>
+      <div class="worry-content"><strong>需要：非常に高い。</strong>日本人の美白ニーズは根強く、薬機法上の「医薬部外品」として効能表示できる成分（アルブチン・トラネキサム酸等）への信頼が高い。紫外線対策との連動需要も強い。</div>
+      <div class="worry-ingredients">ビタミンC（ピュアVC・誘導体）<br>アルブチン<br>トラネキサム酸</div>
+    </div>
+    <div class="worry-row">
+      <div class="worry-label high">乾燥・保湿</div>
+      <div class="worry-content"><strong>需要：高い（通年）。</strong>日本の気候（冬の乾燥・夏の冷房乾燥）から通年需要がある。「保湿しているのに乾く」という悩みが多く、成分の種類・分子量・配合量への関心が高い。差別化余地あり。</div>
+      <div class="worry-ingredients">ヒアルロン酸<br>セラミド<br>スクワラン</div>
+    </div>
+    <div class="worry-row">
+      <div class="worry-label mid-high">エイジングケア（たるみ・シワ）</div>
+      <div class="worry-content"><strong>需要：高い（30代以上）。</strong>美容医療の普及により「コスメで予防する」意識が高まっている。かつては40代以上の市場だったが、20代後半からの予防的エイジングケア需要が急増中。</div>
+      <div class="worry-ingredients">レチノール<br>ペプチド<br>コラーゲン生成促進成分</div>
+    </div>
+    <div class="worry-row">
+      <div class="worry-label mid-high">敏感肌・バリア機能</div>
+      <div class="worry-content"><strong>需要：高い（全年代）。</strong>自称敏感肌の割合が増加しており、「肌に優しい」「刺激ゼロ」訴求が強い。韓国コスメ（Dr.Jart+等）がこのカテゴリーで先行。成分の「引き算」設計が評価される。</div>
+      <div class="worry-ingredients">CICA（ツボクサエキス）<br>セラミド<br>ヘパリン類似物質</div>
+    </div>
+    <div class="worry-row">
+      <div class="worry-label mid">ニキビ・毛穴詰まり</div>
+      <div class="worry-content"><strong>需要：中〜高（10〜20代）。</strong>韓国コスメが圧倒的に強いカテゴリー。COSRXのスネイルムチン・ナイアシンアミドセラムがこの悩みで支持を獲得した典型例。</div>
+      <div class="worry-ingredients">BHA<br>ナイアシンアミド<br>レチノール</div>
+    </div>
+    <div class="worry-row">
+      <div class="worry-label mid">目元ケア（クマ・たるみ）</div>
+      <div class="worry-content"><strong>需要：中（30〜50代）。</strong>高単価商品が多く、「目元専用」という特化訴求が有効。「目元は老けが出やすい」という意識から、他カテゴリーより高い価格を受け入れやすい層が存在する。</div>
+      <div class="worry-ingredients">ペプチド<br>レチノール<br>カフェイン</div>
+    </div>
+
+    <h3 class="mt48">成分トレンドの変遷——「定番」と「新興」の違い</h3>
+
+    <div class="trend-section">
+      <div class="trend-section-title">定番成分（10年以上の実績）</div>
+      <div class="ingredient-grid">
+        <div class="ingredient-card">
+          <div class="ing-name">ヒアルロン酸</div>
+          <div class="ing-type type-classic">Classic</div>
+          <div class="ing-body">保湿の代名詞。認知度は最高だが差別化が難しい。「低分子・高分子・超低分子」などの細分化で付加価値を出す競争が続いている。</div>
+        </div>
+        <div class="ingredient-card">
+          <div class="ing-name">セラミド</div>
+          <div class="ing-type type-classic">Classic</div>
+          <div class="ing-body">バリア機能の修復。敏感肌市場で特に強い。キュレルの成功はセラミドの大衆化を象徴する。</div>
+        </div>
+        <div class="ingredient-card">
+          <div class="ing-name">ビタミンC誘導体</div>
+          <div class="ing-type type-classic">Classic</div>
+          <div class="ing-body">美白の定番。ただし「ピュアVC（アスコルビン酸）」への移行が近年の潮流。安定性と刺激のバランスが課題。</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="trend-section mt32">
+      <div class="trend-section-title">近年注目が急上昇した成分</div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:16px;">
+        <div style="text-align:center;">
+          <img src="file:///Users/minakoiwai/Downloads/assets/retinol_niacinamide.jpg" alt="レチノール・ナイアシナミド" style="height:120px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;">
+          <div style="font-size:10px;color:var(--gray-mid);margin-top:4px;">レチノール・ナイアシナミド</div>
+        </div>
+        <div style="text-align:center;">
+          <img src="file:///Users/minakoiwai/Downloads/assets/cosrx_niacinamide.jpg" alt="COSRX ナイアシナミド" style="height:120px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;">
+          <div style="font-size:10px;color:var(--gray-mid);margin-top:4px;">COSRX ナイアシナミド</div>
+        </div>
+        <div style="text-align:center;">
+          <img src="file:///Users/minakoiwai/Downloads/assets/obagi_c.jpg" alt="Obagi Cセラム" style="height:120px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;">
+          <div style="font-size:10px;color:var(--gray-mid);margin-top:4px;">Obagi Cセラム</div>
+        </div>
+      </div>
+      <div class="ingredient-grid">
+        <div class="ingredient-card">
+          <div class="ing-name">レチノール（ビタミンA）</div>
+          <div class="ing-type type-rising">Rising ↑↑</div>
+          <div class="ing-body">ターンオーバー促進・シワ改善。SNSでの皮膚科医による情報発信が認知拡大の最大要因。「刺激が強い」という懸念を乗り越えるための「低濃度から始める」という教育コンテンツがセットで広まった。2024〜2025年に日本市場での需要が急増（オリコンニュース、2026年3月）。</div>
+        </div>
+        <div class="ingredient-card">
+          <div class="ing-name">ナイアシンアミド（ビタミンB3）</div>
+          <div class="ing-type type-rising">Rising ↑↑</div>
+          <div class="ing-body">美白・毛穴・バリア機能と多機能性が特徴。韓国コスメが先行して普及させ、日本ブランドも追随。「医薬部外品成分」として薬機法上の美白効能表示が可能になったことで需要が加速。</div>
+        </div>
+        <div class="ingredient-card">
+          <div class="ing-name">CICA（ツボクサエキス）</div>
+          <div class="ing-type type-rising">Rising ↑</div>
+          <div class="ing-body">敏感肌・バリア修復。韓国コスメ（Dr.Jart+等）が日本市場での認知を作り、国内ブランドも追随。「炎症を鎮める」という機能が敏感肌ニーズにマッチ。</div>
+        </div>
+        <div class="ingredient-card">
+          <div class="ing-name">ペプチド</div>
+          <div class="ing-type type-rising">Rising ↑↑</div>
+          <div class="ing-body">コラーゲン生成促進・エイジングケア。レチノールより刺激が少ないため、敏感肌のエイジングケア需要を取り込んでいる。2025〜2026年にかけて需要が急拡大中。</div>
+        </div>
+        <div class="ingredient-card">
+          <div class="ing-name">エクソソーム</div>
+          <div class="ing-type type-emerging">Emerging ✦</div>
+          <div class="ing-body">美容医療由来の成分。再生医療の文脈で注目されており、ドクターズコスメ・高価格帯での差別化成分として台頭しつつある。</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="insight-box gold-theme mt32">
+      <div class="label">構造的な変化 — 「早期高機能化」の波</div>
+      <div class="key-statement">20代からレチノール・ペプチドを使う時代——「年齢とともに高単価商品へ」という従来の購買モデルが崩壊している。</div>
+      <div class="text">かつては「保湿→美白→エイジングケア」という順序で消費者が成長していたが、現在はSNSを通じた情報の民主化により、<strong>20代から「レチノール」「ペプチド」を使い始める層が増えている</strong>。これは市場の「早期高機能化」を意味し、従来の「年齢とともに高単価商品に移行する」という購買モデルが崩れつつある。この変化は、<strong>FACINEの訴求層が「若い層からの予防的エイジングケア」にまで拡大できる可能性</strong>を示す。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHAPTER 5: KOREAN COSME ===== -->
+<section class="section-bg-white" id="ch5">
+  <div class="section-wrapper">
+    <div class="chapter-header">
+      <div class="chapter-num mint">Chapter 05</div>
+      <div class="chapter-title">韓国コスメの台頭と<br>競争環境の変化</div>
+      <div class="chapter-lead mint-border">日本のスキンケア市場において、韓国コスメはもはや「外来品」ではなく、<strong>日本ブランドと同等以上の存在感を持つ競合</strong>として確立している。その台頭の構造を理解することは、<span class="hl-mint">台湾ブランドが日本市場に参入する際の最重要な前提知識</span>である。</div>
+    </div>
+
+    <h3>韓国コスメが日本市場で成功した理由</h3>
+    <div class="card-grid card-grid-3 mt24">
+      <div class="card mint-accent">
+        <div class="card-icon">📱</div>
+        <div class="card-title">SNSとKOLの活用</div>
+        <div class="card-body">TikTok・Instagramでの韓国コスメ紹介動画が日本の若年層に直接リーチ。「韓国の美容法（韓国スキンケア）」というコンテンツ文化ごと輸入された。</div>
+      </div>
+      <div class="card mint-accent">
+        <div class="card-icon">💰</div>
+        <div class="card-title">圧倒的なコスパ</div>
+        <div class="card-body">高機能・高成分濃度でありながら、日本ブランドの同等品より30〜50%安い価格設定。「成分で選ぶ」消費者に刺さった。</div>
+      </div>
+      <div class="card mint-accent">
+        <div class="card-icon">🔬</div>
+        <div class="card-title">成分の透明性</div>
+        <div class="card-body">「ナイアシンアミド10%配合」「レチノール0.1%」など、成分名と濃度を前面に出したマーケティングが「成分オタク層」に支持された。</div>
+      </div>
+    </div>
+
+    <h3 class="mt32">韓国コスメが強いカテゴリーと弱いカテゴリー</h3>
+    <table class="styled-table">
+      <thead>
+        <tr>
+          <th>カテゴリー</th>
+          <th>韓国コスメの強さ</th>
+          <th>代表ブランド</th>
+          <th>日本ブランドとの差</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>日焼け止め</td>
+          <td><span class="badge badge-high">非常に強い</span></td>
+          <td>ANESSA（対抗）、ISNTREE、Beauty of Joseon</td>
+          <td>軽いテクスチャー・白浮きなしで優位</td>
+        </tr>
+        <tr>
+          <td>ニキビ・毛穴ケア</td>
+          <td><span class="badge badge-high">非常に強い</span></td>
+          <td>COSRX、Some By Mi</td>
+          <td>成分濃度と価格で圧倒</td>
+        </tr>
+        <tr>
+          <td>敏感肌ケア</td>
+          <td><span class="badge badge-high">強い</span></td>
+          <td>Dr.Jart+、ROUND LAB</td>
+          <td>CICAブームを牽引</td>
+        </tr>
+        <tr>
+          <td>美白・シミケア</td>
+          <td><span class="badge badge-mid">中程度</span></td>
+          <td>MISSHA、Laneige</td>
+          <td>薬機法上の表現制約で日本ブランドが優位な面も</td>
+        </tr>
+        <tr>
+          <td>高価格エイジングケア</td>
+          <td><span class="badge badge-low">弱い</span></td>
+          <td>—</td>
+          <td>「ブランドの高揚感」でデパコスが優位</td>
+        </tr>
+        <tr>
+          <td>サロン専売・ドクターズ</td>
+          <td><span class="badge badge-low">弱い</span></td>
+          <td>—</td>
+          <td>「専門家の推薦」という文脈で日本ブランドが優位</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:24px 0;padding:20px;background:#f8fffe;border-radius:12px;border:1px solid #d0f0e8;">
+      <div style="font-size:12px;font-weight:700;color:var(--gray-dark);width:100%;margin-bottom:8px;">🇰🇷 日本市場で存在感を持つ韓国コスメブランド</div>
+      <div style="text-align:center;">
+        <img src="file:///Users/minakoiwai/Downloads/assets/cosrx_snail_mucin.jpg" alt="COSRX スネイルムチン" style="height:110px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;display:block;">
+        <div style="font-size:10px;color:var(--gray-mid);margin-top:4px;">COSRX</div>
+      </div>
+      <div style="text-align:center;">
+        <img src="file:///Users/minakoiwai/Downloads/assets/drjart_cicapair_tiger.jpg" alt="Dr.Jart+ タイガーグラスクリーム" style="height:110px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;display:block;">
+        <div style="font-size:10px;color:var(--gray-mid);margin-top:4px;">Dr.Jart+</div>
+      </div>
+      <div style="text-align:center;">
+        <img src="file:///Users/minakoiwai/Downloads/assets/beauty_of_joseon_sun.jpg" alt="Beauty of Joseon" style="height:110px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;display:block;">
+        <div style="font-size:10px;color:var(--gray-mid);margin-top:4px;">Beauty of Joseon</div>
+      </div>
+      <div style="text-align:center;">
+        <img src="file:///Users/minakoiwai/Downloads/assets/laneige_sleeping_mask.jpg" alt="Laneige スリーピングマスク" style="height:110px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;display:block;">
+        <div style="font-size:10px;color:var(--gray-mid);margin-top:4px;">Laneige</div>
+      </div>
+      <div style="text-align:center;">
+        <img src="file:///Users/minakoiwai/Downloads/assets/isntree_sun.jpg" alt="ISNTREE" style="height:110px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;display:block;">
+        <div style="font-size:10px;color:var(--gray-mid);margin-top:4px;">ISNTREE</div>
+      </div>
+      <div style="text-align:center;">
+        <img src="file:///Users/minakoiwai/Downloads/assets/some_by_mi_toner.webp" alt="Some By Mi" style="height:110px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;display:block;">
+        <div style="font-size:10px;color:var(--gray-mid);margin-top:4px;">Some By Mi</div>
+      </div>
+      <div style="text-align:center;">
+        <img src="file:///Users/minakoiwai/Downloads/assets/anua_toner.jpg" alt="ANUA" style="height:110px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;display:block;">
+        <div style="font-size:10px;color:var(--gray-mid);margin-top:4px;">ANUA</div>
+      </div>
+    </div>
+
+    <div class="insight-box mint-theme mt32">
+      <div class="label">台湾ブランドへの示唐</div>
+      <div class="key-statement">韓国コスメと同じ土信で戦うな——「高価格エイジングケア」「権威性」「台湾発」という空白地帯で差別化することが鍵である。</div>
+      <div class="text">韓国コスメが「成分・コスパ・SNS」で席巻している市場に、台湾ブランドが同じ土信で戦うのは得策ではない。<strong>韓国コスメが弱い「高価格エイジングケア」「サロン専売」「ドクターズコスメ的権威性」</strong>の文脈でポジションを取ることが、競合回避の基本戦略となる。また「台湾コスメ」というカテゴリーはまだ日本市場で確立されておらず、<strong>「台湾発」という原産地ストーリーを先驱者として確立できるウィンドウが存在する</strong>。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHAPTER 6: SEGMENTS ===== -->
+<section class="section-bg-cream" id="ch6">
+  <div class="section-wrapper">
+    <div class="chapter-header">
+      <div class="chapter-num gold">Chapter 06</div>
+      <div class="chapter-title">消費者セグメントの実態<br>——行動と心理で見る6類型</div>
+      <div class="chapter-lead gold-border">年齢・年収・居住地といったデモグラフィック属性では、日本のスキンケア消費者の行動を説明できない。<strong>「なぜ買うのか」「何を信じて買うのか」という心理と行動のパターン</strong>で消費者を分類することが、<span class="hl">マーケティング設計の精度を上げる</span>。</div>
+    </div>
+
+    <div class="segment-grid">
+      <div class="segment-card seg-1" data-emoji="🔬">
+        <div class="seg-num">TYPE 01</div>
+        <div class="seg-name">成分オタク層</div>
+        <div class="seg-body">成分名・濃度・配合根拠を自分で調べて購入を決める。SNSの皮膚科医・美容研究家アカウントをフォローし、「成分で選ぶ」ことを誇りとしている。韓国コスメの主要顧客層でもある。</div>
+      </div>
+      <div class="segment-card seg-2" data-emoji="👩‍⚕️">
+        <div class="seg-num">TYPE 02</div>
+        <div class="seg-name">専門家フォロワー層</div>
+        <div class="seg-body">「信頼できる専門家（皮膚科医・エステティシャン・美容家）が勧めるものを使う」という購買行動。自分では成分を調べないが、信頼できる情報源のおすすめには高い転換率で反応する。サロン専売品の主要顧客。</div>
+      </div>
+      <div class="segment-card seg-3" data-emoji="✨">
+        <div class="seg-num">TYPE 03</div>
+        <div class="seg-name">トレンド追随層</div>
+        <div class="seg-body">SNSで話題になっているものをいち早く試す。「みんなが使っている」「バズっている」という社会的証明が購買の最大トリガー。リピート率は低いが、新商品の初期拡散に貢献する。</div>
+      </div>
+      <div class="segment-card seg-4" data-emoji="💎">
+        <div class="seg-num">TYPE 04</div>
+        <div class="seg-name">ブランド体験重視層</div>
+        <div class="seg-body">デパコスを中心に、「このブランドを使っている自分」というアイデンティティと高揚感を重視する。成分よりもブランドの世界観・パッケージ・香りといった総合的な体験に価値を見出す。</div>
+      </div>
+      <div class="segment-card seg-5" data-emoji="⚡">
+        <div class="seg-num">TYPE 05</div>
+        <div class="seg-name">時短・効率重視層</div>
+        <div class="seg-body">「なるべく少ないステップで最大の効果を」という思想。オールインワンゲルや多機能美容液への需要が高い。忙しいワーキングマザー・共働き世帯が中心。</div>
+      </div>
+      <div class="segment-card seg-6" data-emoji="🌸">
+        <div class="seg-num">TYPE 06</div>
+        <div class="seg-name">自己肯定感連動型</div>
+        <div class="seg-body">「スキンケアをすること自体が自分を大切にすること」という価値観。効果よりも「使う行為の心地よさ」「テクスチャー・香り・儀式感」を重視する。高価格帯でも「自分へのご褒美」として受け入れやすい。</div>
+      </div>
+    </div>
+
+    <div class="insight-box mt32">
+      <div class="label">Key Insight — セグメント横断の示唐</div>
+      <div class="key-statement">最初の顧客は「専門家フォロワー層」——購入転換率が高く、口コミの信頼性も高いこの層が初期参入の最重要ターゲットである。</div>
+      <div class="text">一人の消費者が複数のセグメントにまたがることも多い（例：成分オタクでありながら、特定ブランドにはブランド体験として投資する）。重要なのは、<strong>どのセグメントを「最初の顧客」として獲得するか</strong>という戦略的優先順位である。特に「専門家フォロワー層」は購入転換率が高く、口コミの信頼性も高いため、初期参入における最重要ターゲットとなりうる。また「成分オタク層」は韓国コスメと重なるため、<strong>FACINEの初期ターゲットは「専門家フォロワー層」と「ブランド体験重視層」の両輸が有力な候補</strong>となる。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHAPTER 7: COMPETITIVE MAP ===== -->
+<section class="section-bg-white" id="ch7">
+  <div class="section-wrapper">
+    <div class="chapter-header">
+      <div class="chapter-num coral">Chapter 07</div>
+      <div class="chapter-title">競合環境の地図<br>——誰と戦うことになるか</div>
+      <div class="chapter-lead">FACINEが日本市場に参入した場合、どの価格帯・チャネルに置くかによって競合が全く変わる。ここでは価格帯×チャネルの2軸で競合マップを整理し、<strong>「空白地帯」と「過密地帯」</strong>を可視化する。<span class="hl-coral">「ミドルプレスティジ帯×EC」と「プレスティジ帯×ドクターズ・サロン」に空白地帯が存在する</span>。</div>
+    </div>
+
+    <h3>価格帯×チャネル別 競合マップ</h3>
+    <div style="overflow-x:auto;margin-top:24px;">
+      <table class="channel-map-table" style="border-radius:12px;overflow:hidden;border:1px solid var(--border);">
+        <thead>
+          <tr>
+            <th style="width:120px;">価格帯</th>
+            <th>ドラッグストア</th>
+            <th>EC</th>
+            <th>デパート</th>
+            <th>ドクターズ・サロン</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="price-label">〜3,000円<br><small>プチプラ</small></td>
+            <td><span class="map-brand strong">肌ラボ</span><span class="map-brand">ちふれ</span><span class="map-brand korean">COSRX</span><span class="map-brand korean">ISNTREE</span></td>
+            <td><span class="map-brand korean">韓国コスメ各社</span><span class="map-brand">無印良品</span></td>
+            <td>—</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td class="price-label">3,000〜8,000円<br><small>ミドル</small></td>
+            <td><span class="map-brand">雪肌精</span><span class="map-brand">キュレル</span><span class="map-brand korean">Laneige</span></td>
+            <td><span class="map-brand">シーボン</span><span class="map-brand korean">Dr.Jart+</span></td>
+            <td><span class="map-brand">IPSA</span><span class="map-brand">THREE</span></td>
+            <td><span class="map-brand">一部サロン系</span></td>
+          </tr>
+          <tr>
+            <td class="price-label">8,000〜20,000円<br><small>プレステージ</small></td>
+            <td>—</td>
+            <td><span class="map-brand strong">Obagi</span><span class="map-brand">DRX</span></td>
+            <td><span class="map-brand">ランコム</span><span class="map-brand">SK-II</span><span class="map-brand">エスティローダー</span></td>
+            <td><span class="map-brand strong">サロン専売各社</span></td>
+          </tr>
+          <tr>
+            <td class="price-label">20,000円〜<br><small>ラグジュアリー</small></td>
+            <td>—</td>
+            <td>—</td>
+            <td><span class="map-brand">シャネル</span><span class="map-brand">クレ・ド・ポー</span><span class="map-brand">ラ・メール</span></td>
+            <td><span class="map-brand">美容外科系コスメ</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:11px;color:var(--gray-mid);margin-top:8px;">凡例：<span class="map-brand strong">赤枠</span>=強い競合、<span class="map-brand korean">緑枠</span>=韓国ブランド</p>
+
+    <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;margin:24px 0;padding:20px;background:#fff8f5;border-radius:12px;border:1px solid #ffe0d0;">
+      <div style="font-size:12px;font-weight:700;color:var(--gray-dark);width:100%;margin-bottom:8px;">🇯🇵 日本市場の主要プレイヤー（プレステージ帯）</div>
+      <div style="text-align:center;">
+        <img src="file:///Users/minakoiwai/Downloads/assets/skii.png" alt="SK-II FTE" style="height:120px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;display:block;">
+        <div style="font-size:10px;color:var(--gray-mid);margin-top:4px;">SK-II</div>
+      </div>
+      <div style="text-align:center;">
+        <img src="file:///Users/minakoiwai/Downloads/assets/lancome_genifique.png" alt="ランコム ジェニフィック" style="height:120px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;display:block;">
+        <div style="font-size:10px;color:var(--gray-mid);margin-top:4px;">ランコム</div>
+      </div>
+      <div style="text-align:center;">
+        <img src="file:///Users/minakoiwai/Downloads/assets/obagi_c.jpg" alt="Obagi Cセラム" style="height:120px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;display:block;">
+        <div style="font-size:10px;color:var(--gray-mid);margin-top:4px;">Obagi</div>
+      </div>
+      <div style="text-align:center;">
+        <img src="file:///Users/minakoiwai/Downloads/assets/cledepeau.jpg" alt="クレ・ド・ポーボーティー" style="height:120px;object-fit:contain;border-radius:8px;border:1px solid var(--border);background:white;padding:4px;display:block;">
+        <div style="font-size:10px;color:var(--gray-mid);margin-top:4px;">クレ・ド・ポー</div>
+      </div>
+    </div>
+
+    <h3 class="mt32">同価格帯・同成分で「選ばれる」ための企業努力</h3>
+    <p>類似した成分・価格帯の商品が乱立する中で、各メーカーが取り組んでいる差別化の方向性は以下の通りである。</p>
+
+    <div class="card-grid card-grid-2 mt16">
+      <div class="card coral-accent">
+        <div class="card-title">① 成分の「ストーリー化」</div>
+        <div class="card-body">「なぜこの成分を、この濃度で、この組み合わせで配合したのか」という開発ストーリーを前面に出す。消費者が他者に語れる「理由」を提供することで口コミが生まれる。Obagiの「ビタミンC＝Obagi」という成分ブランディングが典型例。</div>
+      </div>
+      <div class="card mint-accent">
+        <div class="card-title">② 「使い方」の教育コンテンツ化</div>
+        <div class="card-body">商品単体ではなく「正しい使い方・ルーティン」を提案することで、複数商品のクロスセルと継続使用を促進する。SNSでのルーティン動画がこの役割を担う。</div>
+      </div>
+      <div class="card gold-accent">
+        <div class="card-title">③ 「体感の速さ」の設計</div>
+        <div class="card-body">2〜4週間以内に「変わった」と感じさせる処方設計と、その変化を消費者が認識できるようにするコミュニケーション（ビフォーアフター事例の提供等）。</div>
+      </div>
+      <div class="card yellow-accent">
+        <div class="card-title">④ コミュニティの形成</div>
+        <div class="card-body">「このブランドを使っている人たちのコミュニティ」を作ることで、ブランドへの帰属意識を生む。@cosmeのクチコミ文化や、ブランド公式SNSのコメント欄がこの機能を果たす。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHAPTER 8: DESIGN CONSTRAINTS ===== -->
+<section class="section-bg-coral" id="ch8">
+  <div class="section-wrapper">
+    <div class="chapter-header">
+      <div class="chapter-num coral">Chapter 08</div>
+      <div class="chapter-title">日本市場特有の設計制約<br>——文化的インサイト</div>
+      <div class="chapter-lead">台湾で成功した商品をそのまま日本に持ち込んでも、日本の消費者に受け入れられない可能性がある。日本市場には<strong>「香り」「刺激」「テクスチャー」</strong>という 3つの設計制約が存在し、<span class="hl">これらを無視した商品は初期の試用段階で脱落する</span>。</div>    </div>
+
+    <div class="card-grid card-grid-3 mt24">
+      <div class="card coral-accent">
+        <div class="card-icon">🌸</div>
+        <div class="card-title">① 無香料・微香料への強い選好</div>
+        <div class="card-body">
+          ナリス化粧品の調査（2020年）によれば、<strong>約半数の女性が「無香料の化粧品を好む」</strong>と回答。無香料に対するイメージの上位は「肌にやさしい」「安心・安全」「刺激が少ない」であり、香りのなさが「誠実さ・信頼性」のシグナルとして機能している。<br><br>
+          台湾・韓国コスメでは香りを「体験価値」として積極的に使うブランドが多いが、日本市場では<strong>「香りが強い＝肌への負担が大きい」</strong>という連想が生じやすい。
+        </div>
+      </div>
+      <div class="card mint-accent">
+        <div class="card-icon">⚠️</div>
+        <div class="card-title">② 刺激への強い回避傾向</div>
+        <div class="card-body">
+          NYLE調査（2022年）によれば、<strong>敏感肌女性の約6割が「購入した美容商品で症状が悪化した経験がある」</strong>と回答している。この経験が「新しい商品を試すことへの慎重さ」を生み出しており、初回試用のハードルを高めている。<br><br>
+          「刺激ゼロ」「アレルギーテスト済み」「パッチテスト済み」などの訴求は、日本市場では購買障壁を下げる重要な要素となる。
+        </div>
+      </div>
+      <div class="card gold-accent">
+        <div class="card-icon">💧</div>
+        <div class="card-title">③ テクスチャーのパラドックス</div>
+        <div class="card-body">
+          PR TIMES調査（2025年）によれば、<strong>敏感肌の約8割が「保湿効果」を最重視しながら、同時にベタつきを嫌う</strong>という矛盾した要求を持っている。「しっかり保湿されているのに、さらっとしている」という相反する体験を同時に実現することが、日本市場での高評価につながる。<br><br>
+          「水のようにさらさら」「肌に溶け込む」「ベタつかない」というテクスチャー訴求は、日本市場で特に有効なコミュニケーションワードである。
+        </div>
+      </div>
+    </div>
+
+    <div class="insight-box mt32">
+      <div class="label">実践的示唐 — FACINEへの問い</div>
+      <div class="key-statement">台湾市場向けの処方のまま日本に持ち込むな——無香料・低刺激・「サラっと保湿」の3要件を満たす日本向けローカライズが必須である。</div>
+      <div class="text">FACINEの現行商品は、日本市場の3つの制約（無香料選好・刺激回避・テクスチャーのパラドックス）に対してどのような設計になっているか。台湾市場向けの処方のまま日本に投入するのか、日本向けにローカライズするのかは、<strong>参入前に必ず確認すべき最重要事項</strong>の一つである。特に香りの強い商品は「肏への負担」と連想されるリスクが高く、<strong>無香料または微香料の日本向けバージョンの開発が市場参入の実質的な前提条件</strong>となる。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHAPTER 9: REGULATIONS ===== -->
+<section class="section-bg-white" id="ch9">
+  <div class="section-wrapper">
+    <div class="chapter-header">
+      <div class="chapter-num mint">Chapter 09</div>
+      <div class="chapter-title">規制と信頼構造<br>——薬機法・表現制約</div>
+      <div class="chapter-lead mint-border">日本の化粧品市場は<strong>薬機法（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律）</strong>によって、商品の表現・訴求内容が厳しく規制されている。台湾市場と比較して、<span class="hl-mint">この規制の存在が日本市場のマーケティング設計に根本的な制約をもたらす</span>。</div>
+    </div>
+
+    <h3>化粧品と医薬部外品の違い</h3>
+    <div class="reg-compare">
+      <div class="reg-box allowed">
+        <div class="reg-title">✅ 医薬部外品（薬用化粧品）で表現できること</div>
+        <div class="reg-item">「美白効果がある」（承認された有効成分配合の場合）</div>
+        <div class="reg-item">「シワを改善する」（レチノール等の承認成分）</div>
+        <div class="reg-item">「ニキビを防ぐ」「肌荒れを防ぐ」</div>
+        <div class="reg-item">「メラニンの生成を抑え、シミ・そばかすを防ぐ」</div>
+      </div>
+      <div class="reg-box forbidden">
+        <div class="reg-title">❌ 一般化粧品では表現できないこと</div>
+        <div class="reg-item">「シミが消える」「シワがなくなる」などの断定的な効能表示</div>
+        <div class="reg-item">「〇〇を治す」「〇〇を改善する」という医薬品的表現</div>
+        <div class="reg-item">「〇〇%の人に効果があった」などの臨床データの直接引用（一定の条件外）</div>
+        <div class="reg-item">「医師が推薦」という表現（承認なしの場合）</div>
+      </div>
+    </div>
+
+    <h3>台湾との表現自由度の差</h3>
+    <p>台湾の化粧品規制（薬事法）は日本の薬機法と比較して、効能・効果の表現に関してより柔軟な面がある。台湾市場で使用していたコピーや訴求文言をそのまま日本語に翻訳して使用すると、<strong>薬機法違反となるリスクが高い</strong>。</p>
+
+    <div class="insight-box mt24">
+      <div class="label">日本市場特有の信頼構造</div>
+      <div class="key-statement">日本では「言い切らないこと」が信頼を生む——控えめな表現が「誠実なブランド」のシグナルとなる。</div>
+      <div class="text">逆説的ではあるが、日本市場では<strong>「言い切らないこと」が信頼を生む</strong>場合がある。「○○が期待できます」「○○をサポートします」という控えめな表現の方が、消費者に「誠実なブランド」として受け取られやすい。強い断言表現は「怖しい」「誤大広告では」という疑念を生じさせる可能性があり、これは台湾・韓国コスメの積極的な効能訴求とは対照的な文化的特性である。<strong>台湾市場向けのマーケティングコピーを日本語にそのまま翻訳することは薬機法違反のリスクがあり、日本市場向けのコピーライティングの全面的な再設計が必要</strong>である。</div>
+    </div>
+
+    <h3 class="mt32">実務上の注意点</h3>
+    <div class="card-grid card-grid-2 mt16">
+      <div class="card coral-accent">
+        <div class="card-title">輸入化粧品の届出義務</div>
+        <div class="card-body">外国製化粧品を日本で販売する場合、製造販売業許可を持つ事業者が「化粧品製造販売届」を提出する必要がある。全成分の日本語表示も義務付けられている。</div>
+      </div>
+      <div class="card mint-accent">
+        <div class="card-title">SNS広告・インフルエンサー投稿の規制</div>
+        <div class="card-body">インフルエンサーによる投稿も薬機法の適用対象となる。「#PR」表示義務に加え、効能効果の表現が規制される。2021年の薬機法改正により、違反した場合の罰則が強化された。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHAPTER 10: SNS ===== -->
+<section class="section-bg-cream" id="ch10">
+  <div class="section-wrapper">
+    <div class="chapter-header">
+      <div class="chapter-num gold">Chapter 10</div>
+      <div class="chapter-title">SNSプラットフォーム別の役割と<br>認知獲得の構造</div>
+      <div class="chapter-lead gold-border">日本のスキンケア消費者は複数のSNSプラットフォームを使い分けており、それぞれのプラットフォームが購買プロセスの異なるフェーズで異なる役割を担っている。<strong>「どこで認知を取り、どこで購買意欲を高め、どこで背中を押すか」</strong>を設計することが重要である。<span class="hl">各プラットフォームに適したコンテンツを用意することが、日本市場での認知獲得の基本構造である</span>。</div>
+    </div>
+
+    <div class="sns-grid">
+      <div class="sns-card">
+        <div class="sns-icon">📸</div>
+        <div>
+          <div class="sns-name">Instagram</div>
+          <div class="sns-role">ブランド世界観の形成・憧れの醸成</div>
+          <div class="sns-body">高品質なビジュアルによるブランドイメージの構築が主目的。「保存」機能により、後から参照される「情報ストック」としての役割も持つ。デパコス・プレステージブランドが特に強い。</div>
+        </div>
+      </div>
+      <div class="sns-card">
+        <div class="sns-icon">🎵</div>
+        <div>
+          <div class="sns-name">TikTok</div>
+          <div class="sns-role">バイラル・トレンド発信・若年層への認知</div>
+          <div class="sns-body">「バズった商品」の認知拡大に最も効果的。ビフォーアフター動画・使用感レビューが拡散しやすい。韓国コスメが日本市場での認知を獲得した最大の媒体。10〜20代への初期認知に有効。</div>
+        </div>
+      </div>
+      <div class="sns-card">
+        <div class="sns-icon">▶️</div>
+        <div>
+          <div class="sns-name">YouTube</div>
+          <div class="sns-role">詳細な成分解説・長尺レビューによる信頼形成</div>
+          <div class="sns-body">皮膚科医・美容研究家による成分解説動画が「成分オタク層」「専門家フォロワー層」に強く刺さる。購入前の最終確認として視聴されることが多く、コンバージョンへの影響が大きい。</div>
+        </div>
+      </div>
+      <div class="sns-card">
+        <div class="sns-icon">⭐</div>
+        <div>
+          <div class="sns-name">@cosme</div>
+          <div class="sns-role">口コミ資産の蓄積・購入前の最終判断材料</div>
+          <div class="sns-body">日本最大の化粧品口コミサイト。購入前に必ず確認する消費者が多く、「口コミ数が少ない商品は選ばれない」という状況が定着している。ランキング入りは爆発的な認知拡大につながる。</div>
+        </div>
+      </div>
+      <div class="sns-card">
+        <div class="sns-icon">🔍</div>
+        <div>
+          <div class="sns-name">X（旧Twitter）</div>
+          <div class="sns-role">リアルタイムの口コミ・「使ってみた」の拡散</div>
+          <div class="sns-body">「買ってみた」「使ってみた」という生の声が拡散しやすい。特に「プチプラ高コスパ発見」系の投稿がバイラルしやすく、ドラコス・ミドル価格帯の商品の認知拡大に有効。</div>
+        </div>
+      </div>
+      <div class="sns-card">
+        <div class="sns-icon">📖</div>
+        <div>
+          <div class="sns-name">LINEショッピング・楽天</div>
+          <div class="sns-role">購買直前のポイント・価格比較</div>
+          <div class="sns-body">認知・検討が済んだ後の「どこで買うか」の最終比較に使われる。ポイント還元率・まとめ買い割引が購買の最終トリガーとなる。</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="insight-box mt32">
+      <div class="label">購買ファネルとSNSの対応</div>
+      <div class="key-statement">TikTokで認知を取り、@cosmeで信頼を積み、ECで購買させる——日本市場の認知獲得は「各プラットフォームの役割分担」が前提である。</div>
+      <div class="text">
+        <strong>認知：</strong>TikTok → <strong>興味・検討：</strong>Instagram / YouTube → <strong>信頼形成：</strong>@cosme / YouTube（皮膚科医） → <strong>購買決定：</strong>EC / 楽天 → <strong>リピート・推証：</strong>@cosme口コミ / X<br><br>
+        この流れを設計した上で、各プラットフォームに適したコンテンツを用意することが、日本市場での認知獲得の基本構造である。<strong>韓国コスメがTikTokで認知を獲得した構造を分析すると、初期投資すべきは「認知（TikTok）」と「信頼（@cosme）」の2点であり、この2点を同時に立ち上げることが日本市場での初期認知獲得の最小単位となる</strong>。
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHAPTER 11: FASCINE IMPLICATIONS ===== -->
+<section style="background: linear-gradient(135deg, #1a1a1a 0%, #2a1a0a 100%); color: white;" id="ch11">
+  <div class="section-wrapper">
+    <div class="chapter-header">
+      <div class="chapter-num coral">Chapter 11</div>
+      <div class="chapter-title" style="color:white;">FACINEへの示唆<br>——「勝てるポジション」を考える前提</div>
+      <div class="chapter-lead" style="border-color:var(--coral);color:rgba(255,255,255,0.75);">ここまでの市場分析を踏まえ、FACINEが日本市場に参入する際に最低限確認すべき問いと、初期的な示唆を整理する。これはあくまで<strong style="color:var(--coral)">仮説の出発点</strong>であり、FACINEとの相互理解プロセスを通じて精緻化されるものである。</div>
+    </div>
+
+    <div class="card-grid card-grid-2 mt32">
+      <div class="card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);">
+        <div class="card-icon">🎯</div>
+        <div class="card-title" style="color:white;">「韓国コスメと同じ土俵に立たない」</div>
+        <div class="card-body" style="color:rgba(255,255,255,0.7);">
+          成分・コスパ・SNSバイラルという韓国コスメの強みの土俵で戦うことは避けるべきである。FACINEが台湾市場で培った強みが「韓国コスメが弱い領域」と重なるかどうかを確認することが最初の問いとなる。
+        </div>
+      </div>
+      <div class="card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);">
+        <div class="card-icon">🌏</div>
+        <div class="card-title" style="color:white;">「台湾発」という文脈の活用可能性</div>
+        <div class="card-body" style="color:rgba(255,255,255,0.7);">
+          「韓国コスメ」というカテゴリーが確立された今、「台湾コスメ」というカテゴリーはまだ空白地帯に近い。「台湾の美容文化・素材・哲学」を前面に出すことで、韓国コスメとの差別化軸を作れる可能性がある。
+        </div>
+      </div>
+      <div class="card" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);">
+        <div class="card-icon">💡</div>
+        <div class="card-title" style="color:white;">日本市場特有の制約への対応</div>
+        <div class="card-body" style="color:rgba(255,255,255,0.7);">
+          無香料選好・刺激回避・テクスチャーのパラドックス・薬機法の4つの制約に対して、現行の商品設計とマーケティング表現がどのように対応できるかを評価する必要がある。
+        </div>
+      </div>
+      <div class="card" style="background:rgba(244,132,95,0.15);border-color:var(--coral);">
+        <div class="card-icon">🚀</div>
+        <div class="card-title" style="color:var(--coral);">次のステップ：相互理解プログラム</div>
+        <div class="card-body" style="color:rgba(255,255,255,0.7);">
+          この資料はあくまでRF側が日本市場について整理した「初期仮説」である。FACINEの商品・顧客・成功要因・台湾での競合優位性を深く理解した上で、<strong style="color:white;">「日本市場でFACINEが勝てるポジション」</strong>を共同で設計するプロセスが次のフェーズとなる。
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:48px;padding:32px;background:rgba(244,132,95,0.1);border-radius:16px;border:1px solid rgba(244,132,95,0.3);">
+      <div style="font-size:11px;letter-spacing:3px;color:var(--coral);font-weight:700;margin-bottom:12px;">CLOSING NOTE</div>
+      <p style="color:rgba(255,255,255,0.8);font-size:15px;line-height:1.9;margin:0;">日本のスキンケア市場は、「何を売るか」よりも「誰に、どこで、どのように信頼を作るか」が勝敗を決める市場である。FACINEが台湾で培ったブランドの本質的な強みを、日本の消費者心理と市場構造に翻訳する作業——それがこれからのプロセスの核心である。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REFERENCES ===== -->
+<section class="section-bg-white">
+  <div class="section-wrapper">
+    <h3 style="font-size:14px;letter-spacing:2px;color:var(--gray-mid);text-transform:uppercase;">参考文献・データソース</h3>
+    <table class="styled-table" style="font-size:12px;">
+      <thead>
+        <tr>
+          <th>機関・媒体</th>
+          <th>内容</th>
+          <th>参照箇所</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>矢野経済研究所</td><td>化粧品・ドクターズコスメ市場規模調査（2024年）</td><td>第7章・第2章</td></tr>
+        <tr><td>PwC Strategy&amp;</td><td>6つの価値観セグメントで読み解く日本の化粧品市場</td><td>第6章</td></tr>
+        <tr><td>INTAGE</td><td>韓国コスメの日本市場シェアと購買層調査</td><td>第5章</td></tr>
+        <tr><td>ナリス化粧品</td><td>無香料化粧品に関する消費者意識調査（2020年）</td><td>第8章</td></tr>
+        <tr><td>NYLE</td><td>敏感肌女性の美容商品使用実態調査（2022年）</td><td>第8章</td></tr>
+        <tr><td>PR TIMES</td><td>敏感肌の保湿・テクスチャーに関する調査（2025年）</td><td>第8章</td></tr>
+        <tr><td>オリコンニュース</td><td>美容液戦国時代・成分買いブームの実態（2026年3月）</td><td>第4章</td></tr>
+        <tr><td>WTC（watataku）</td><td>Obagiが高価格でも売れ続ける理由・成分ブランディング分析（2025年）</td><td>第2章・第7章</td></tr>
+        <tr><td>経済産業省</td><td>電子商取引に関する市場調査（2022年）</td><td>第2章</td></tr>
+        <tr><td>厚生労働省・日本化粧品工業連合会</td><td>化粧品の効能の範囲ガイドライン</td><td>第9章</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="report-footer">
+  <strong>FASCINE × RF — 日本スキンケア市場 深掘り教育資料</strong><br>
+  作成：Minako Iwai（RF）｜2026年4月｜社外秘・取扱注意<br>
+  本資料は提案書付属の教育資料であり、記載内容は公開情報および各種調査データに基づく考察を含みます。
+</footer>
+
+
+
+</body></html>
